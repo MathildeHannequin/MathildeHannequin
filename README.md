@@ -12,8 +12,7 @@ De la **conception graphique** à la **photographie**, en passant par le **web d
 
 - **Date de naissance** : *08/12/2001*  
 - **Localisation** : *Audruicq, France*  
-- **Email** : **[hannequinmathilde@gmail.com](mailto:hannequinmathilde@gmail.com)**  
-- **Téléphone** : *07 72 06 04 55*  
+- **Email** : **hannequinmathilde[@]gmail.com**  
 - **LinkedIn** : **[Mathilde Hannequin](https://www.linkedin.com/in/mathildehannequin/)**
 
 
